@@ -56,13 +56,6 @@ Actualmente estoy formándome en desarrollo Full Stack en la UTN, mientras traba
 - Desarrollando proyectos web.
 - Trabajando en el crecimiento de GODØ 3D.
 
-## ✦ Mi actividad en GitHub
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sofipvk16-sudo&bg_color=0d1117&color=BA9BE8&line=BA9BE8&point=ffffff&area=true&hide_border=true&hide_title=true" width="100%" alt="Mi actividad en GitHub"/>
-
-</div>
 
 ## ✦ Contacto
 
