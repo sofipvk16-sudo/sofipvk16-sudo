@@ -60,9 +60,7 @@ Actualmente estoy formándome en desarrollo Full Stack en la UTN, mientras traba
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=sofipvk16-sudo&show_icons=true&theme=transparent&title_color=BA9BE8&icon_color=BA9BE8&text_color=999999&hide_border=true" width="48%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sofipvk16-sudo&layout=compact&theme=transparent&title_color=BA9BE8&text_color=999999&hide_border=true" width="40%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sofipvk16-sudo&bg_color=0d1117&color=BA9BE8&line=BA9BE8&point=ffffff&area=true&hide_border=true&hide_title=true" width="100%" alt="Mi actividad en GitHub"/>
 
 </div>
 
