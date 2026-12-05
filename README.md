@@ -12,12 +12,8 @@
 ## ✦ Sobre mí
 
 Soy estudiante de Sistemas y desarrolladora web freelance, de La Plata, Argentina.
-
 Me interesa el desarrollo web, el diseño de interfaces y la creación de soluciones digitales para negocios y emprendimientos.
-
 Actualmente estoy formándome en desarrollo Full Stack en la UTN, mientras trabajo en proyectos propios y para clientes.
-
-También soy cofundadora de GODØ 3D, un emprendimiento dedicado a las impresiones 3D personalizadas.
 
 ## ✦ Tecnologías y herramientas
 
